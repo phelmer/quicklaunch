@@ -11,15 +11,15 @@
     "test:run": "vitest run"
   },
   "dependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
     "motion": "^12.0.0",
     "zustand": "^5.0.0",
     "lucide-react": "^0.556.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.2.8",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.1.2",
     "jsdom": "^27.3.0",
